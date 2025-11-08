@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CINEMA CLUB</title>
+  <!-- link css custom -->
+  <link rel="stylesheet" href="style.css">
+  <!-- link bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <!-- Icon Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body class="min-vh-100 bg-dark" data-bs-theme="dark">
+
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg bg-dark fixed-top" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand text-danger" href="#">CINEMA CLUB</a>
+      <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon "></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="https://editorial.rottentomatoes.com/">News</a>
+          </li>
+          <li class="nav-item ">
+            <a class="nav-link " href="https://editorial.rottentomatoes.com/article/movie-re-releases-calendar/">
+              Data Film
+            </a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- end navbar -->
+
+  <!-- header -->
+  <div class="px-4 py-5 my-5 text-center container-header">
+    <h1 class="display-5 fw-bold text-danger">Cinema Club</h1>
+    <div class="col-lg-6 mx-auto">
+      <p class="lead mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore voluptatem velit magnam
+        doloribus, harum, laboriosam dolores temporibus officiis vel cupiditate asperiores ducimus totam at labore
+        quaerat molestiae cumque itaque repellendus.</p>
+      <div class="d-grid gap-2 d-sm-flex justify-content-sm-center ">
+
+        <a href="https://www.rottentomatoes.com/" target="_blank">
+          <button type="button" class="btn btn-dark btn-lg px-4 gap-3 text-uppercase">
+            CONOSCI PIÙ DI NOI !!
+          </button>
+        </a>
+
+        <!-- button trigger modal -->
+        <button type="button" class="btn btn-danger btn-lg px-4 text-uppercase" data-bs-toggle="modal"
+          data-bs-target="#staticBackdrop">
+          VUOI LAVORARE CON NOI?
+        </button>
+
+        <!-- Modal 1 -->
+        <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">LAVORA CON NOI</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+
+              <div class="modal-body">
+                <form>
+                  <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="exampleInputPassword1" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="exampleInputPassword1">
+                    <div class="form-text">Don't forget your password.</div>
+                  </div>
+
+                  <!-- 🔹 Pulsante che chiude il primo modal e apre il secondo usando dismiss modal -->
+                  <button type="button" class="btn btn-primary" data-bs-dismiss="modal" data-bs-toggle="modal"
+                    data-bs-target="#exampleModal2">
+                    Send
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal 2 (fuori dal primo modale) -->
+        <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel2"
+          aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel2">Grazie per averci contattato!</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                Don't forget to remember your application may be rejected. Good luck!
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- end modal 2 -->
+
+      </div>
+    </div>
+  </div>
+  <!--end header -->
+
+  <!-- start main -->
+  <main class="container mb-5">
+    <!-- cards section -->
+    <h3 class="text-center mb-4 text-danger h1">Prossimamente al Cinema</h3>
+    <section class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <!-- card 1 -->
+        <div class="card h-100">
+          <a href="https://www.rottentomatoes.com/m/predator_badlands">
+            <img src="/media/films/predator.png" class="card-img-top" alt="imgine of Predator: Badlands">
+          </a>
+          <div class="card-body">
+            <h5 class="card-title">Predator: Badlands</h5>
+            <p class="card-text">"Predator: Badlands," which stars Elle Fanning and Dimitrius Schuster-Koloamatangi, is
+              set in the future on a remote planet, where a young Predator.......</p>
+          </div>
+          <div class="card-footer">
+            <a href="https://www.rottentomatoes.com/m/predator_badlands">
+              <button type="button" class="btn btn-danger">
+                Scopri di più</button>
+            </a>
+          </div>
+        </div>
+        <!-- end card 1 -->
+      </div>
+      <div class="col">
+        <!-- card 2 -->
+        <div class="card h-100">
+          <a href="https://www.rottentomatoes.com/m/the_fantastic_four_first_steps">
+            <img src="/media/films/4fantastic.png" class="card-img-top" alt="imgine of The Fantastic Four: First Steps">
+          </a>
+          <div class="card-body">
+            <h5 class="card-title">The Fantastic Four: First Steps</h5>
+            <p class="card-text">Set against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel
+              Studios' "The Fantastic Four: First Steps" introduces Marvel's First Family--Reed Richard....</p>
+          </div>
+          <div class="card-footer">
+            <a href="https://www.rottentomatoes.com/m/the_fantastic_four_first_steps">
+              <button type="button" class="btn btn-danger">
+                Scopri di più</button>
+            </a>
+          </div>
+        </div>
+        <!-- end card 2 -->
+      </div>
+      <div class="col">
+        <!-- card 3 -->
+        <div class="card h-100">
+          <a href="https://www.rottentomatoes.com/m/zootopia_2">
+            <img src="/media/films/zootopia.png" class="card-img-top" alt="imgine of Zootopia">
+          </a>
+          <div class="card-body">
+            <h5 class="card-title">Zootopia 2</h5>
+            <p class="card-text">In Walt Disney Animation Studios' "Zootopia 2," detectives Judy Hopps (voiced by
+              Ginnifer Goodwin) and Nick Wilde (voiced by Jason Bateman) find themselves on the.....</p>
+          </div>
+          <div class="card-footer">
+            <a href="https://www.rottentomatoes.com/m/zootopia_2">
+              <button type="button" class="btn btn-danger">
+                Scopri di più</button>
+            </a>
+          </div>
+        </div>
+        <!-- end card 3 -->
+      </div>
+    </section>
+    <!-- end cards section -->
+
+    <!-- section films of the week and FAQ -->
+    <section class="row mt-5 mb-5 g-4 justify-content-center align-items-start">
+      <div class="col-12 col-md-6 d-flex flex-column align-items-center">
+        <h3 class="text-center mb-4 text-danger">Films of the Week</h3>
+        <!-- carousel -->
+        <div id="carouselExampleIndicators" class="carousel slide w-100" data-bs-ride="true">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+              aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+              aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+              aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="/media/carousel/keeper.png" class="d-block w-100" alt="First slide">
+            </div>
+            <div class="carousel-item">
+              <img src="/media/carousel/king-ivory.png" class="d-block w-100" alt="Second slide">
+            </div>
+            <div class="carousel-item">
+              <img src="/media/carousel/running_man.png" class="d-block w-100" alt="Third slide">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+        <!-- end carousel -->
+      </div>
+
+      <div class="col-12 col-md-6 d-flex flex-column align-items-center">
+        <h3 class="text-center mb-4 text-danger">FAQ</h3>
+        <!-- FAQ -->
+        <div class="accordion w-100" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                aria-expanded="true" aria-controls="collapseOne">
+                Come posso acquistare i biglietti per i film?
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Puoi acquistare i biglietti online tramite il nostro sito web o direttamente presso la biglietteria
+                del
+                cinema.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                Quali sono gli orari di apertura del cinema?
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Il cinema è aperto tutti i giorni dalle 10:00 alle 23:00.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                Offrite sconti per studenti o anziani?
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Sì, offriamo sconti speciali per studenti e anziani. Presenta un documento valido al momento
+                dell'acquisto.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFour">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                Posso pagare con carta di credito?
+              </button>
+            </h2>
+            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Si, puoi pagare con carta di credito tramite il nostro sito web o direttamente presso la
+                biglietteria del cinema.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFive">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                Posso pagare con PayPal?
+              </button>
+            </h2>
+            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Si, puoi pagare con PayPal tramite il nostro sito web o direttamente presso la biglietteria del
+                cinema.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingSix">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                Come posso contattare il cinema?
+              </button>
+            </h2>
+            <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Puoi contattare il cinema tramite il nostro sito web o direttamente presso la biglietteria del
+                cinema.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingSeven">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                Posso cambiare la data di un film?
+              </button>
+            </h2>
+            <div id="collapseSeven" class="accordion-collapse collapse" aria-labelledby="headingSeven"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Si, puoi cambiare la data di un film tramite il nostro sito web o direttamente presso la
+                biglietteria del cinema.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingEight">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
+                Posso cambiare l'ora di un film?
+              </button>
+            </h2>
+            <div id="collapseEight" class="accordion-collapse collapse" aria-labelledby="headingEight"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Si, puoi cambiare l'ora di un film tramite il nostro sito web o direttamente presso la
+                biglietteria del cinema.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingNine">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseNine" aria-expanded="false" aria-controls="collapseNine">
+                Posso cambiare la sala di un film?
+              </button>
+            </h2>
+            <div id="collapseNine" class="accordion-collapse collapse" aria-labelledby="headingNine"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Si, puoi cambiare la sala di un film tramite il nostro sito web o direttamente presso la
+                biglietteria del cinema.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTen">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTen" aria-expanded="false" aria-controls="collapseTen">
+                Posso cambiare il numero di biglietti?
+              </button>
+            </h2>
+            <div id="collapseTen" class="accordion-collapse collapse" aria-labelledby="headingTen"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Si, puoi cambiare il numero di biglietti tramite il nostro sito web o direttamente presso la
+                biglietteria del cinema.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingEleven">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseEleven" aria-expanded="false" aria-controls="collapseEleven">
+                Posso cambiare il tipo di biglietto?
+              </button>
+            </h2>
+            <div id="collapseEleven" class="accordion-collapse collapse" aria-labelledby="headingEleven"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Si, puoi cambiare il tipo di biglietto tramite il nostro sito web o direttamente presso la
+                biglietteria del cinema.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwelve">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwelve" aria-expanded="false" aria-controls="collapseTwelve">
+                Posso cambiare il prezzo del biglietto?
+              </button>
+            </h2>
+            <div id="collapseTwelve" class="accordion-collapse collapse" aria-labelledby="headingTwelve"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Si, puoi cambiare il prezzo del biglietto tramite il nostro sito web o direttamente presso la
+                biglietteria del cinema.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThirteen">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThirteen" aria-expanded="false" aria-controls="collapseThirteen">
+                Posso cambiare il nome del cliente?
+              </button>
+            </h2>
+            <div id="collapseThirteen" class="accordion-collapse collapse" aria-labelledby="headingThirteen"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Si, puoi cambiare il nome del cliente tramite il nostro sito web o direttamente presso la
+                biglietteria del cinema.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFourteen">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFourteen" aria-expanded="false" aria-controls="collapseFourteen">
+                Posso cambiare il cognome del cliente?
+              </button>
+            </h2>
+            <div id="collapseFourteen" class="accordion-collapse collapse" aria-labelledby="headingFourteen"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Si, puoi cambiare il cognome del cliente tramite il nostro sito web o direttamente presso la
+                biglietteria del cinema.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFifteen">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFifteen" aria-expanded="false" aria-controls="collapseFifteen">
+                Posso cambiare il telefono del cliente?
+              </button>
+            </h2>
+            <div id="collapseFifteen" class="accordion-collapse collapse" aria-labelledby="headingFifteen"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Si, puoi cambiare il telefono del cliente tramite il nostro sito web o direttamente presso la
+                biglietteria del cinema.
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- end FAQ -->
+      </div>
+    </section>
+    <!-- end section films of the week and FAQ -->
+  </main>
+  <!-- end main -->
+
+
+  <!-- footer -->
+  <div class="container-fluid bg-dark mt-5" data-bs-theme="dark">
+    <footer class="mt-10 pt-5 border-top">
+      <div class="row">
+        <div class="col-6 col-md-2 mb-3">
+          <h5>Creato da</h5>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2">ANTHONY LOZANO</li>
+            <li class="nav-item mb-2">P.V: 161684615321515</li>
+            <li class="nav-item mb-2">INDIRIZZO: via 1/3</li>
+            <li class="nav-item mb-2">CITTA': Milano</li>
+            <li class="nav-item mb-2">CAP: 20100</li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-2 mb-3">
+          <h5>SOCIAL</h5>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2"><a href="https://twitter.com/rottentomatoes"
+                class="nav-link p-0 text-body-secondary"><i class="bi bi-twitter-x"></i> Twitter</a></li>
+            <li class="nav-item mb-2"><a href="https://www.facebook.com/rottentomatoes"
+                class="nav-link p-0 text-body-secondary"><i class="bi bi-facebook"></i> Facebook</a></li>
+            <li class="nav-item mb-2"><a href="https://www.instagram.com/rottentomatoes/"
+                class="nav-link p-0 text-body-secondary"><i class="bi bi-instagram"></i> Instagram</a></li>
+            <li class="nav-item mb-2"><a href="Www.linkedin.com" class="nav-link p-0 text-body-secondary"><i
+                  class="bi bi-linkedin"></i> Linkedin</a></li>
+            <li class="nav-item mb-2"><a href="Www.google.com" class="nav-link p-0 text-body-secondary"><i
+                  class="bi bi-google"></i>
+                Google</a></li>
+          </ul>
+        </div>
+        <div class="col-md-5 offset-md-1 mb-3">
+          <form>
+            <h5>Subscribe to our newsletter</h5>
+            <p>Monthly digest of what's new and exciting from us.</p>
+            <div class="d-flex flex-column flex-sm-row w-100 gap-2"> <label for="newsletter1"
+                class="visually-hidden">Email address</label> <input id="newsletter1" type="email" class="form-control"
+                placeholder="Email address">
+              <!-- trigger modal -->
+              <button class="btn btn-danger" type="button" data-bs-toggle="modal" data-bs-dismiss="modal"
+                data-bs-target="#staticBackdrop2">Subscribe</button>
+              <!-- Modal -->
+              <div class="modal fade" id="staticBackdrop2" tabindex="-1" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h1 class="modal-title fs-5" id="exampleModalLabel">Thank you for Subscribe</h1>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                      You have successfully subscribed to our newsletter.
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <input type="checkbox" name="newsletter" id="newsletter" class="mt-2">
+            <label for="newsletter" class="text-body-secondary">I agree to the <a href="#">privacy policy</a>.</label>
+          </form>
+        </div>
+      </div>
+      <div class="d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top">
+        <p>&copy; <span id="currentYear"></span> Company, Inc. All rights reserved.</p>
+        <p>Designed by <a href="https://getbootstrap.com/" class="text-body-secondary">Bootstrap</a>.</p>
+        <p>Powered by <a href="https://www.rottentomatoes.com/" class="text-body-secondary">The Movie Database</a>.</p>
+      </div>
+    </footer>
+  </div>
+  <!-- end footer -->
+
+
+
+
+
+
+
+
+
+  <!-- script bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>

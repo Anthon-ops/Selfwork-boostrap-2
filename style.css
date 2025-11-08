@@ -1,0 +1,64 @@
+/* general */
+
+* {
+  font-family: Arial, sans-serif;
+}
+
+/* nav */
+.nav-link:hover {
+  color: red !important;
+  padding: 5px;
+  font-weight: bold;
+  transition: color 0.3s ease-in-out;
+}
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  font-family: "Times New Roman", Times, serif;
+}
+.navbar-brand:hover {
+  color: white !important;
+  padding: 5px;
+  font-weight: bold;
+  transition: color 0.3s ease-in-out;
+}
+/* header */
+h1,
+.h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+  font-family: "Times New Roman", Times, serif;
+}
+.container-header {
+  background-image: url(media/header.png);
+  background-size: cover;
+  background-position: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  padding: 100px 20px;
+  border-radius: 10px;
+}
+/* card */
+.card {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  transition: transform 0.3s ease-in-out;
+  margin-bottom: 20px;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+/* acordion custom */
+.accordion-button {
+  background-color: #f8f9fa;
+  color: #333;
+  font-weight: bold;
+}
+.accordion-button:hover {
+  color: red;
+}
+.accordion-body {
+  background-color: #fff;
+  color: #555;
+}
